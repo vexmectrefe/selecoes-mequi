@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mc Intro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<section class="intro-pin" id="introPin">
+  <div class="intro-pin-glow"></div>
+
+  <div class="intro-pin-sticky">
+    <img src="./assets/meclogo.png" class="intro-pin-logo" id="introPinLogo" alt="McDonald's">
+
+    <h1 class="intro-pin-title" id="introPinTitle">
+      O sabor entra em campo
+    </h1>
+
+    <p class="intro-pin-subtitle" id="introPinSubtitle">
+      Seleções do Méqui
+    </p>
+
+    <img 
+      src="./assets/seleçõesmequi.png" 
+      class="selecoes-poster" 
+      id="selecoesPoster" 
+      alt="Seleções do Méqui"
+    >
+  </div>
+</section>
+
+
+
+<section class="matchup-section" id="matchupSection">
+  <div class="match-bg"></div>
+
+  <div class="match-header">
+    <strong>Seleções do Méqui</strong>
+    <span>Selecionar lanches</span>
+  </div>
+
+  <div class="match-stage">
+    <span class="side-label left">CASA</span>
+    <span class="side-label right">FORA</span>
+
+    <div class="team-card home-card">
+      <div class="league">MÉQUI CUP</div>
+      <div class="mini-flag" id="homeMiniFlag"></div>
+
+      <div class="team-main">
+        <button class="nav-arrow left-arrow" id="prevHome">‹</button>
+        <h3 id="homeName">Brasil</h3>
+        <img id="homeImg" src="./assets/burguerbrasil-removebg-preview.png" alt="Brasil">
+        <button class="nav-arrow right-arrow" id="nextHome">›</button>
+
+        <div class="stars" id="homeStars">★★★★★</div>
+
+        <div class="stats">
+          <span>ATA <b id="homeAta">99</b></span>
+          <span>MEI <b id="homeMei">98</b></span>
+          <span>DEF <b id="homeDef">97</b></span>
+        </div>
+      </div>
+
+      <button class="ready-btn">Pronto!</button>
+    </div>
+
+    <div class="versus-box">
+      <strong>VS</strong>
+      <span>Opções de vantagem</span>
+    </div>
+
+    <div class="team-card away-card selected">
+      <div class="league">MÉQUI CUP</div>
+      <div class="mini-flag" id="awayMiniFlag"></div>
+
+      <div class="team-main yellow">
+        <button class="nav-arrow left-arrow" id="prevAway">‹</button>
+        <h3 id="awayName">Alemanha</h3>
+        <img id="awayImg" src="./assets/burgueralemanha-removebg-preview.png" alt="Alemanha">
+        <button class="nav-arrow right-arrow" id="nextAway">›</button>
+
+        <div class="stars" id="awayStars">★★★★☆</div>
+
+        <div class="stats">
+          <span>ATA <b id="awayAta">97</b></span>
+          <span>MEI <b id="awayMei">99</b></span>
+          <span>DEF <b id="awayDef">94</b></span>
+        </div>
+      </div>
+
+      <div class="league bottom">Libertadores do Sabor</div>
+    </div>
+  </div>
+</section>
+
+<section class="grill-pin" id="grillPin">
+  <div class="grill-pin-sticky">
+    <div class="big-m">M</div>
+
+    <div class="grill-copy">
+      <span>FEITO NA HORA</span>
+
+      <h2>
+        <span class="grill-line">O Méqui</span>
+        <span class="grill-line">tá dando</span>
+        <span class="grill-line">show</span>
+        <span class="grill-line">na chapa</span>
+      </h2>
+
+      <p>Ingredientes entram em campo enquanto a chapa esquenta.</p>
+    </div>
+
+    <div class="grill-scene">
+      <div class="hot-plate"></div>
+
+      <img src="./assets/bun-bottom.png" class="grill-layer bun-bottom-g" data-y="285" alt="">
+      <img src="./assets/cheese-2.png" class="grill-layer cheese-g" data-y="250" alt="">
+      <img src="./assets/meat.png" class="grill-layer meat-g" data-y="218" alt="">
+      <img src="./assets/sauce.png" class="grill-layer sauce-g" data-y="190" alt="">
+      <img src="./assets/bacon.png" class="grill-layer bacon-g" data-y="165" alt="">
+      <img src="./assets/tomato.png" class="grill-layer tomato-g" data-y="138" alt="">
+      <img src="./assets/lettuce.png" class="grill-layer lettuce-g" data-y="112" alt="">
+      <img src="./assets/bun-top.png" class="grill-layer bun-top-g" data-y="55" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="penalty-final" id="penaltyFinal">
+  <div class="penalty-bg"></div>
+
+  <div class="penalty-content">
+    <span class="penalty-kicker">★ DESAFIO FINAL ★</span>
+
+    <h2>O gol da vitória</h2>
+
+    <p>Escolha sua seleção, mire no gol e desbloqueie o combo campeão.</p>
+
+    <div class="team-select" id="teamSelect">
+      <button class="team-option active" data-name="Brasil" data-burger="./assets/burguerbrasil-removebg-preview.png" data-ball="./assets/bolabrasil.png">
+        🇧🇷 Brasil
+      </button>
+
+      <button class="team-option" data-name="Alemanha" data-burger="./assets/burgueralemanha-removebg-preview.png" data-ball="./assets/bolaalemanha.png">
+        🇩🇪 Alemanha
+      </button>
+
+      <button class="team-option" data-name="Argentina" data-burger="./assets/burguerargentina-removebg-preview.png" data-ball="./assets/bolaargentina.png">
+        🇦🇷 Argentina
+      </button>
+
+      <button class="team-option" data-name="México" data-burger="./assets/burguer_mexico-removebg-preview.png" data-ball="./assets/bolamexico.png">
+        🇲🇽 México
+      </button>
+
+      <button class="team-option" data-name="EUA" data-burger="./assets/burguerusa-removebg-preview.png" data-ball="./assets/bolaeua.png">
+        🇺🇸 EUA
+      </button>
+
+      <button class="team-option" data-name="Itália" data-burger="./assets/burgueritalia-removebg-preview.png" data-ball="./assets/bolaitalia.png">
+        🇮🇹 Itália
+      </button>
+
+      <button class="team-option" data-name="Espanha" data-burger="./assets/burguerespanha-removebg-preview.png" data-ball="./assets/bolaespanha.png">
+        🇪🇸 Espanha
+      </button>
+    </div>
+
+    <div class="penalty-layout">
+      <div class="instructions">
+        <div>
+          <strong>1</strong>
+          <span>Mova o mouse para mirar</span>
+        </div>
+
+        <div>
+          <strong>2</strong>
+          <span>Clique para chutar</span>
+        </div>
+
+        <div>
+          <strong>3</strong>
+          <span>Acerte o gol e desbloqueie</span>
+        </div>
+      </div>
+
+      <div class="penalty-field" id="penaltyField">
+        <div class="penalty-goal"></div>
+        <div class="penalty-net"></div>
+        <div class="penalty-keeper" id="penaltyKeeper"></div>
+        <div class="penalty-target" id="penaltyTarget"></div>
+
+        <img 
+          src="./assets/bolabrasil.png" 
+          class="penalty-ball" 
+          id="penaltyBall" 
+          alt="Bola Brasil"
+        >
+      </div>
+
+      <div class="reward-preview">
+        <span>Combo Campeão</span>
+
+        <h3 id="rewardTeam">Brasil</h3>
+
+        <img 
+          id="rewardBurger" 
+          src="./assets/burguerbrasil-removebg-preview.png" 
+          alt="Burger Brasil"
+        >
+      </div>
+    </div>
+  </div>
+
+  <div class="goal-modal" id="goalModal">
+    <span>GOOOOOOL DO MÉQUI</span>
+
+    <h3>Combo campeão desbloqueado</h3>
+
+    <img 
+      id="modalBurger" 
+      src="./assets/burguerbrasil-removebg-preview.png" 
+      alt="Combo Campeão"
+    >
+
+    <button id="closeGoalModal">Voltar ao campo</button>
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
